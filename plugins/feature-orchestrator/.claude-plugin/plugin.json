@@ -1,0 +1,9 @@
+{
+  "name": "feature-orchestrator",
+  "description": "Multi-feature autonomous builder with integration coherence. Plans features with PROJECT_SPEC, generates TODO docs in parallel, resolves dependencies, then executes each feature through Code Review and Commit workflows.",
+  "version": "1.0.0",
+  "author": {
+    "name": "godzillaaa"
+  },
+  "license": "MIT"
+}

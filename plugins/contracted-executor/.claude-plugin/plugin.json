@@ -1,0 +1,9 @@
+{
+  "name": "contracted-executor",
+  "description": "General-purpose task executor that completes tasks and returns structured results with predictable OUTPUT block format.",
+  "version": "1.0.0",
+  "author": {
+    "name": "godzillaaa"
+  },
+  "license": "MIT"
+}

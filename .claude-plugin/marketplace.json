@@ -1,0 +1,26 @@
+{
+  "name": "godzillaaa-plugins",
+  "owner": {
+    "name": "godzillaaa"
+  },
+  "plugins": [
+    {
+      "name": "feature-orchestrator",
+      "source": "./plugins/feature-orchestrator",
+      "description": "Multi-feature autonomous builder with integration coherence. Plans features with PROJECT_SPEC, generates TODO docs in parallel, resolves dependencies, then executes each feature through Code Review and Commit workflows.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "contracted-executor",
+      "source": "./plugins/contracted-executor",
+      "description": "General-purpose task executor that completes tasks and returns structured results with predictable OUTPUT block format.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "todo-doc-generator",
+      "source": "./plugins/todo-doc-generator",
+      "description": "Creates comprehensive, structured TODO documents for development sprints, feature implementations, or project phases.",
+      "version": "1.0.0"
+    }
+  ]
+}

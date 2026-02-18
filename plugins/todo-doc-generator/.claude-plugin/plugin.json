@@ -1,0 +1,9 @@
+{
+  "name": "todo-doc-generator",
+  "description": "Creates comprehensive, structured TODO documents for development sprints, feature implementations, or project phases.",
+  "version": "1.0.0",
+  "author": {
+    "name": "godzillaaa"
+  },
+  "license": "MIT"
+}
